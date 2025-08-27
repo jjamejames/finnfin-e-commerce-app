@@ -1,0 +1,11 @@
+# สำหรับทุก root
+*/node_modules
+
+*/.env
+backend/config.env
+frontend/.env
+admin/.env
+
+.DS_Store
+dist
+build

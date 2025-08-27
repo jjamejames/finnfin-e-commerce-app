@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Prata&display=swap');
+@import "tailwindcss";
+
+
+
+* {
+    scrollbar-width: none;
+    font-family: "Outfit", sans-serif;
+}
+
+.prata-regular {
+    font-family: "Prata", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.active{
+    background-color: #d1d5dc;
+    border-color: #1f283c;
+}
+
+select,input,textarea{
+    border:1px solid #d1d5dc ;
+    outline-color: #1f283c;
+    border-radius: 4px;
+
+}
